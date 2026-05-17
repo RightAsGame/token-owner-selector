@@ -30,7 +30,8 @@
     "requires": [
       {
         "id": "token-control-dock",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/RightAsGame/token-control-dock/releases/latest/download/module.json"
       }
     ]
   },

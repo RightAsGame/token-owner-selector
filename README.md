@@ -1,6 +1,6 @@
 # Token Owner Selector
 
-Token Owner Selector adds a GM-only **Owner** dropdown to [Token Control Dock](../token-control-dock/README.md). The dropdown changes ownership for the Actor represented by the currently selected token.
+Token Owner Selector adds a GM-only **Owner** dropdown to [Token Control Dock](https://github.com/RightAsGame/token-control-dock). The dropdown changes ownership for the Actor represented by the currently selected token.
 
 ## Requirements
 
