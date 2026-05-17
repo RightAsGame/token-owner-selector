@@ -1,0 +1,18 @@
+{
+  "TOKEN_OWNER_SELECTOR.Dock.Group": "Ownership",
+  "TOKEN_OWNER_SELECTOR.Owner.Label": "Owner",
+  "TOKEN_OWNER_SELECTOR.Owner.Tooltip": "Set selected token actor owner",
+  "TOKEN_OWNER_SELECTOR.Owner.SelectOwner": "Select owner...",
+  "TOKEN_OWNER_SELECTOR.Owner.NoPlayerOwner": "No player owner",
+  "TOKEN_OWNER_SELECTOR.Owner.MultipleOwners": "Multiple owners",
+  "TOKEN_OWNER_SELECTOR.Owner.NoEligibleUsers": "No eligible players",
+  "TOKEN_OWNER_SELECTOR.Roles.Player": "Player",
+  "TOKEN_OWNER_SELECTOR.Roles.Trusted": "Trusted Player",
+  "TOKEN_OWNER_SELECTOR.Notifications.NoActor": "Selected token has no Actor to assign.",
+  "TOKEN_OWNER_SELECTOR.Notifications.NoSingleToken": "Select exactly one token to assign an owner.",
+  "TOKEN_OWNER_SELECTOR.Notifications.InvalidUser": "Choose a valid player user.",
+  "TOKEN_OWNER_SELECTOR.Notifications.InsufficientPermission": "You do not have permission to update that Actor.",
+  "TOKEN_OWNER_SELECTOR.Notifications.MissingDock": "Token Owner Selector requires Token Control Dock. Enable Token Control Dock and reload.",
+  "TOKEN_OWNER_SELECTOR.Notifications.UpdateFailed": "Actor ownership update failed. See the console for details.",
+  "TOKEN_OWNER_SELECTOR.Notifications.OwnerSet": "{actor} owner set to {user}."
+}

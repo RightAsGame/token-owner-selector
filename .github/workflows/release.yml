@@ -1,0 +1,44 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate manifest version matches tag
+        shell: bash
+        run: |
+          version="$(jq -r .version module.json)"
+          tag="${GITHUB_REF_NAME#v}"
+          if [[ "$version" != "$tag" ]]; then
+            echo "module.json version $version does not match tag $GITHUB_REF_NAME"
+            exit 1
+          fi
+
+      - name: Build module zip
+        shell: bash
+        run: |
+          zip -r token-owner-selector.zip \
+            module.json \
+            README.md \
+            docs \
+            lang \
+            scripts \
+            styles
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            module.json
+            token-owner-selector.zip
